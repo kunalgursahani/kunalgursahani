@@ -38,3 +38,11 @@ I specialize in bridging enterprise ERP ecosystems (S/4HANA, SAP BTP, ABAP/RAP) 
 ### 📫 Connect
 - Currently exploring: **Agentic AI, RAG pipelines, and SAP Business AI (Joule / AI Core)**
 - Based in **Bengaluru, India**
+
+
+### 🐍 Contribution Snake
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kunalgursahani/kunalgursahani/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kunalgursahani/kunalgursahani/output/github-contribution-grid-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/kunalgursahani/kunalgursahani/output/github-contribution-grid-snake.svg" />
+</picture>
