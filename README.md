@@ -17,7 +17,7 @@
 
 I'm an SAP Technical Lead at Airbus. I connect enterprise ERP (S/4HANA, SAP BTP, ABAP/RAP) with modern full-stack web and AI systems.
 
-### Featured project
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=4000&color=00D2FF&vCenter=true&width=500&height=40&lines=Featured+project" alt="Featured project" />
 
 **[Winter Arc](https://github.com/kunalgursahani/winterarc)**: a training journal for workouts, weight, protein and steps over Oct to Dec 2026.
 
@@ -27,19 +27,30 @@ I'm an SAP Technical Lead at Airbus. I connect enterprise ERP (S/4HANA, SAP BTP,
 - Row-level security, so each user can access only their own data
 - Analytics, personal records, milestones and shareable progress cards
 
-### Tech
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=4000&color=00D2FF&vCenter=true&width=500&height=40&lines=Tech" alt="Tech" />
 
 | Area | Tools |
 |---|---|
 | SAP | S/4HANA, SAP BTP, ABAP, RAP |
 | Web | TypeScript, React, Tailwind CSS, Supabase |
 
-### Currently exploring
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=4000&color=00D2FF&vCenter=true&width=500&height=40&lines=Currently+exploring" alt="Currently exploring" />
 
 - Agentic AI, MCP, RAG pipelines and SAP Business AI (Joule, AI Core)
 - Interactive 3D web experiences and local vision AI with Ollama
 - End-to-end evals, inference optimization and cloud-native architecture
 
-### Off the clock
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=4000&color=00D2FF&vCenter=true&width=500&height=40&lines=Off+the+clock" alt="Off the clock" />
 
 Indoor cycling on Zwift, outdoor rides, strength training and creative side projects.
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=4000&color=00D2FF&vCenter=true&width=500&height=40&lines=My+contributions" alt="My contributions" />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kunalgursahani/kunalgursahani/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/kunalgursahani/kunalgursahani/output/snake.svg" alt="Snake eating my contribution graph" />
+  </picture>
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:00d2ff&height=120&section=footer" alt="" />
