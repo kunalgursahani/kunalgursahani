@@ -11,24 +11,35 @@
 </div>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kunalgursahani&label=PROFILE+VIEWS&color=00d2ff&style=for-the-badge" alt="Profile Views" />
   <img src="https://img.shields.io/badge/LOCATION-BENGALURU%2C%20INDIA-1f2937?style=for-the-badge&logo=google-maps&logoColor=00d2ff" alt="Location" />
   <img src="https://img.shields.io/badge/FOCUS-ENTERPRISE%20AI%20%26%20BTP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white" alt="Focus" />
 </p>
 
----
+I'm an SAP Technical Lead at Airbus. I connect enterprise ERP (S/4HANA, SAP BTP, ABAP/RAP) with modern full-stack web and AI systems.
 
-### ⚡ About Me
+### Featured project
 
-```yaml
-name: Kunal Gursahani
-role: SAP Technical Lead @ Airbus
-location: Bengaluru, India
-mission: Bridging enterprise ERP (S/4HANA, SAP BTP, ABAP/RAP) with modern full-stack web & AI systems
-currently_exploring:
-  - Agentic AI, MCP, RAG pipelines & SAP Business AI (Joule / AI Core)
-  - Interactive 3D web experiences & local vision AI (Ollama)
-  - End-to-end evals, inference optimization & cloud-native architecture
-off_the_clock:
-  - Indoor cycling on Zwift (JetBlack Victory 2) & outdoor rides
-  - Strength training & building creative side projects
+**[Winter Arc](https://github.com/kunalgursahani/winterarc)**: a training journal for workouts, weight, protein and steps over Oct to Dec 2026.
+
+`TypeScript` `React 19` `TanStack Start` `Tailwind CSS` `Supabase` `Vite`
+
+- Email and password sign-in
+- Row-level security, so each user can access only their own data
+- Analytics, personal records, milestones and shareable progress cards
+
+### Tech
+
+| Area | Tools |
+|---|---|
+| SAP | S/4HANA, SAP BTP, ABAP, RAP |
+| Web | TypeScript, React, Tailwind CSS, Supabase |
+
+### Currently exploring
+
+- Agentic AI, MCP, RAG pipelines and SAP Business AI (Joule, AI Core)
+- Interactive 3D web experiences and local vision AI with Ollama
+- End-to-end evals, inference optimization and cloud-native architecture
+
+### Off the clock
+
+Indoor cycling on Zwift, outdoor rides, strength training and creative side projects.
